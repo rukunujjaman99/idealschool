@@ -1,0 +1,60 @@
+/* Breakpoints: mobile ≤576, tablet 577–991, laptop 992–1199, desktop ≥1200 */
+@media (min-width:1200px){
+ .mainnav .navbar-nav{width:100%;align-items:center;justify-content:space-between}
+ .mainnav .nav-link{padding:1.05rem .15rem!important}
+ .mainnav .nav-link.active::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--gold)}
+ .mainnav .nav-cta .nav-link{padding:.45rem .75rem!important;border-radius:30px}
+ .mainnav .nav-cta .nav-link.active::after{display:none}
+ .mainnav .nav-cta-gold .nav-link{background:var(--gold);color:var(--deep)}
+ .nav-cta-gold .nav-caret{padding-left:.3rem}
+ .nav-cta-line .nav-link{border:1px solid var(--gold)}
+ .nav-split .dropdown-menu{top:100%;left:0}
+ .nav-item.dropdown:hover .dropdown-menu,.nav-item.dropdown:focus-within .dropdown-menu{display:block;margin:0}
+}
+@media (min-width:1200px) and (max-width:1399.98px){.mainnav .nav-link{font-size:.76rem}.mainnav .nav-cta .nav-link{padding:.4rem .55rem!important}.nav-cta .nav-link i{display:none}.nav-caret{padding-inline:0;font-size:.75rem}}
+@media (max-width:1199.98px){
+ .mainnav{padding:.55rem 0}
+ .mainnav .brand-mini{display:flex;flex:1;margin:0 .75rem 0 0}
+ .brand-mini img{width:40px;height:40px}.brand-mini strong{color:#fff;font-size:.95rem}.brand-mini small{display:none}
+ .masthead{display:none}
+ .mainnav .navbar-collapse{max-height:calc(100vh - 80px);overflow-y:auto}
+ .mainnav .navbar-nav{padding:.7rem 0}
+ .nav-item{border-bottom:1px solid rgba(255,255,255,.1)}
+ .nav-split{flex-wrap:wrap}.nav-split .nav-link{flex:1}.nav-caret{width:48px;height:42px}
+ .nav-split .dropdown-menu{position:static;width:100%;background:var(--deep);border:0;box-shadow:none;margin:0 0 .5rem}
+ .dropdown-item{color:#e0eaf6}.dropdown-item.active{background:transparent;color:var(--gold)}.dropdown-item:hover{color:var(--navy)}
+ .mainnav .nav-link{padding:.75rem .4rem;font-size:.95rem}
+ .mainnav .nav-cta-gold .nav-link{color:var(--gold)}
+}
+@media (max-width:991.98px){
+ html{scroll-padding-top:76px}
+ .section{padding:4rem 0}.row.g-5{--bs-gutter-x:1.5rem}
+ .topbar .socials{display:none}
+ .topbar .container{justify-content:center;padding-block:.35rem}.topbar ul:not(.socials){justify-content:center}
+ .quick-grid{grid-template-columns:1fr 1fr}.quick a{border-bottom:1px solid var(--line)}
+ .sticky-side{position:static;align-self:auto}
+ .login-card{grid-template-columns:1fr}
+ .hero .swiper-slide::after{background:linear-gradient(180deg,rgba(9,33,60,.97) 0%,rgba(12,42,74,.92) 55%,rgba(12,42,74,.1) 85%)}
+ .hero .swiper-slide{height:680px;align-items:flex-start;padding-top:3rem}
+ .hero-bg{object-position:72% bottom;top:auto;height:45%}
+ .hero .swiper-slide{background:var(--deep)}
+ .cta .container{flex-direction:column;text-align:center}.cta .actions{justify-content:center}
+}
+@media (max-width:576px){
+ .section{padding:3.2rem 0}.sec-head{margin-bottom:2rem}
+ .topbar{font-size:.72rem}.topbar ul:not(.socials){gap:.1rem .9rem}
+ .hero .swiper-slide{height:660px;padding-top:2.2rem}.hero-copy>p{font-size:.95rem}.hero-copy .actions .btn{padding:.65rem 1.1rem}
+ .hero-controls .sw-prev,.hero-controls .sw-next{display:none}
+ .quick a{padding:.9rem .7rem;gap:.55rem}.quick i{font-size:1.15rem}.quick strong{font-size:.82rem}.quick small{display:none}
+ .event,.notice{gap:.85rem;padding:1rem}.date{width:62px}.date strong{font-size:.85rem}.date span{font-size:.62rem}
+ .form-card{padding:1.4rem 1.1rem}.login{padding:2rem 0}.login-card form,.login-side{padding:2rem 1.3rem}
+ .nl-row{flex-direction:column;background:transparent;padding:0}
+ .timeline li{grid-template-columns:1fr;gap:0}.timeline .year{text-align:left;border-left:3px solid var(--gold);padding:0 0 .3rem 2rem}
+ .panel{padding:1.6rem}
+ .collage .c1{width:92%}.seal{font-size:.72rem}
+ .toolbar input{min-width:0;width:100%}.toolbar>div:last-child{width:100%}
+ .section .actions .btn{flex:1 1 auto}
+}
+@media (max-width:380px){.brand-mini strong{font-size:.8rem}.brand-mini{gap:.5rem}.navbar-toggler span{display:none}}
+@media (max-width:339.98px){.quick-grid{grid-template-columns:1fr}.brand-mini strong{font-size:.72rem}}
+@media (max-width:576px){.hero-controls{bottom:48px;justify-content:center}.hero-controls .swiper-pagination,.hero-controls .sw-pause{background:rgba(9,33,60,.85)}.hero-controls .swiper-pagination{padding:.35rem .7rem;border-radius:20px}.hero .actions .btn{padding:.65rem 1.1rem}}
